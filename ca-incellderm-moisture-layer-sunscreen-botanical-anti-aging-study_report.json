@@ -854,5 +854,9 @@
       ],
       "conclusion": "Le INCELLDERM Moisture Layer Sunscreen démontre un succès exceptionnel en matière d'hydratation, d'adaptation de texture pour les hivers canadiens et de valeur perçue, atteignant des scores Top-2-Box élevés dans ces domaines. Cependant, son positionnement en tant que substitut direct du Rétinol fait face à des obstacles psychologiques et liés à l'efficacité importants, comme en témoignent un NPS négatif (-17,5) et des taux élevés de 'Doute d'Efficacité'. Pour convertir les sceptiques en promoteurs, RIMAN doit prioriser la transparence grâce à un étiquetage INCI clair et des preuves de données cliniques solides qui valident les affirmations anti-âge botaniques par rapport aux points de référence établis tels que La Roche-Posay. Se concentrer sur les forces apaisantes et hydratantes (Centella, HA 8 Couches) tout en construisant progressivement la confiance dans le complexe Luisant Mela XD sera essentiel pour capter les segments à patrimoine net élevé et B2B recherchant des alternatives douces mais efficaces aux rétinoïdes agressifs."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
